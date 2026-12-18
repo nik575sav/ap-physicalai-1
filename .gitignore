@@ -210,3 +210,14 @@ __marimo__/
 logs/
 *.mp4
 *.pt
+
+# Submitted experiment artifacts
+/results/*.zip
+!/results/*/logs/
+!/results/*/logs/*/
+!/results/*/logs/*/model_1000.pt
+!/results/*/logs/*/model_499.pt
+/results/*/logs/*/events.out.tfevents.*
+!/results/*/evaluation/*/inference.mp4
+!/results/*/evaluation/*/inference_console.log
+!/results/*/training_console.log

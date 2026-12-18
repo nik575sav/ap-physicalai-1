@@ -1,0 +1,16 @@
+{
+  "experiment": "qpos_strong",
+  "num_envs": 4096,
+  "max_iters": 1001,
+  "save_interval": 50,
+  "seed": 1,
+  "code_change": "env_cfg.reward_config.scales.robot_target_qpos = 30.0",
+  "ppo_overrides": {},
+  "device": "Tesla T4",
+  "training_reward_scales": {
+    "box_target": 8.0,
+    "gripper_box": 4.0,
+    "no_floor_collision": 0.25,
+    "robot_target_qpos": 30.0
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "experiment": "max_iters_500",
+  "code_change": "EXPERIMENT = \"max_iters_500\"\nMAX_ITERS = 500",
+  "training_seconds": 2373.3642060756683,
+  "training_mean_reward": 1334.3177490234375,
+  "training_mean_reward_iteration": 499,
+  "checkpoint": "model_499.pt",
+  "episodes": 10,
+  "eval_seed": 42,
+  "grasps": 10,
+  "grasp_rate": 1.0,
+  "successes": 8,
+  "success_rate": 0.8,
+  "mean_eval_reward": 1441.6796009480954,
+  "mean_final_distance_m": 0.025100508860152745,
+  "grasp_z_threshold_m": 0.2,
+  "success_threshold_m": 0.05,
+  "evaluation_reward_scales": {
+    "box_target": 8.0,
+    "gripper_box": 4.0,
+    "no_floor_collision": 0.25,
+    "robot_target_qpos": 0.3
+  }
+}

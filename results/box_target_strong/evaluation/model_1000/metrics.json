@@ -1,0 +1,24 @@
+{
+  "experiment": "box_target_strong",
+  "code_change": "env_cfg.reward_config.scales.box_target = 40.0",
+  "training_seconds": 4329.288592576981,
+  "training_mean_reward": 1068.7982177734375,
+  "training_mean_reward_iteration": 1000,
+  "checkpoint": "model_1000.pt",
+  "episodes": 10,
+  "eval_seed": 42,
+  "grasps": 0,
+  "grasp_rate": 0.0,
+  "successes": 0,
+  "success_rate": 0.0,
+  "mean_eval_reward": 693.2318804264069,
+  "mean_final_distance_m": 0.3679568430828196,
+  "grasp_z_threshold_m": 0.2,
+  "success_threshold_m": 0.05,
+  "evaluation_reward_scales": {
+    "box_target": 8.0,
+    "gripper_box": 4.0,
+    "no_floor_collision": 0.25,
+    "robot_target_qpos": 0.3
+  }
+}

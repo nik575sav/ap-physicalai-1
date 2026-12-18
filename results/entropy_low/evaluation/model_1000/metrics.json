@@ -1,0 +1,24 @@
+{
+  "experiment": "entropy_low",
+  "code_change": "cfg_dict[\"algorithm\"][\"entropy_coef\"] = 0.005",
+  "training_seconds": 4546.96729183197,
+  "training_mean_reward": 1292.1575927734375,
+  "training_mean_reward_iteration": 1000,
+  "checkpoint": "model_1000.pt",
+  "episodes": 10,
+  "eval_seed": 42,
+  "grasps": 10,
+  "grasp_rate": 1.0,
+  "successes": 9,
+  "success_rate": 0.9,
+  "mean_eval_reward": 1395.6260763823987,
+  "mean_final_distance_m": 0.02463875358865923,
+  "grasp_z_threshold_m": 0.2,
+  "success_threshold_m": 0.05,
+  "evaluation_reward_scales": {
+    "box_target": 8.0,
+    "gripper_box": 4.0,
+    "no_floor_collision": 0.25,
+    "robot_target_qpos": 0.3
+  }
+}
