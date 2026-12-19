@@ -32,9 +32,7 @@ tensorboard --logdir results/tensorboard_logs
 
 ## Артефакты экспериментов
 
-[Скачать полные архивы пяти экспериментов на Google Диске](
-https://drive.google.com/drive/folders/1aDKoMOn1pCVUlAT6NgF3o1UGH-zFGv2j?usp=sharing
-)
+[Скачать полные архивы пяти экспериментов на Google Диске](https://drive.google.com/drive/folders/1aDKoMOn1pCVUlAT6NgF3o1UGH-zFGv2j?usp=sharing)
 
 В ZIP-архивах сохранены модели, чекпоинты, файлы TensorBoard, консольные логи, видео инференса и метрики. Общий объём архивов — около 429 МБ. Для просмотра кривых после скачивания распакуйте каждый архив в отдельную подпапку и укажите общий каталог в TensorBoard.
 
