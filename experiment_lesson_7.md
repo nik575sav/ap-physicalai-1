@@ -13,7 +13,7 @@
 
 ## Запуск в Colab
 
-Используем [train_entropy_low.ipynb](train_entropy_low.ipynb) с именем эксперимента `entropy_low`. Сравниваем с [train.ipynb](train.ipynb) при одинаковых `NUM_ENVS`, `MAX_ITERS = 1001` и `TRAIN_SEED = 1`. Ноутбук оценивает последние чекпоинты на десяти эпизодах с seed от 42 до 51.
+Используем [train_entropy_low.ipynb](notebooks/train_entropy_low.ipynb) с именем эксперимента `entropy_low`. Сравниваем с [train.ipynb](notebooks/train.ipynb) при одинаковых `NUM_ENVS`, `MAX_ITERS = 1001` и `TRAIN_SEED = 1`. Ноутбук оценивает последние чекпоинты на десяти эпизодах с seed от 42 до 51.
 
 | Эксперимент | Изменения в коде | Команда запуска | `mean_reward` | SR (k/10) | Время обучения | Поведение |
 |---|---|---|---:|---:|---:|---|

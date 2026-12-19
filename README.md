@@ -6,11 +6,11 @@
 
 | Эксперимент | Ноутбук | Финальный `mean_reward` | SR | Инференс |
 |---|---|---:|---:|---|
-| baseline | [train.ipynb](train.ipynb) | 1423,02 | 10/10 | [видео](results/baseline/evaluation/model_1000/inference.mp4) · [метрики](results/baseline/evaluation/model_1000/metrics.json) |
-| max_iters_500 | [train_max_iters_500.ipynb](train_max_iters_500.ipynb) | 1334,32 | 8/10 | [видео](results/max_iters_500/evaluation/model_499/inference.mp4) · [метрики](results/max_iters_500/evaluation/model_499/metrics.json) |
-| box_target_strong | [train_box_target_strong.ipynb](train_box_target_strong.ipynb) | 1068,80 | 0/10 | [видео](results/box_target_strong/evaluation/model_1000/inference.mp4) · [метрики](results/box_target_strong/evaluation/model_1000/metrics.json) |
-| qpos_strong | [train_qpos_strong.ipynb](train_qpos_strong.ipynb) | 4538,28 | 0/10 | [видео](results/qpos_strong/evaluation/model_1000/inference.mp4) · [метрики](results/qpos_strong/evaluation/model_1000/metrics.json) |
-| entropy_low | [train_entropy_low.ipynb](train_entropy_low.ipynb) | 1292,16 | 9/10 | [видео](results/entropy_low/evaluation/model_1000/inference.mp4) · [метрики](results/entropy_low/evaluation/model_1000/metrics.json) |
+| baseline | [train.ipynb](notebooks/train.ipynb) | 1423,02 | 10/10 | [видео](results/baseline/evaluation/model_1000/inference.mp4) · [метрики](results/baseline/evaluation/model_1000/metrics.json) |
+| max_iters_500 | [train_max_iters_500.ipynb](notebooks/train_max_iters_500.ipynb) | 1334,32 | 8/10 | [видео](results/max_iters_500/evaluation/model_499/inference.mp4) · [метрики](results/max_iters_500/evaluation/model_499/metrics.json) |
+| box_target_strong | [train_box_target_strong.ipynb](notebooks/train_box_target_strong.ipynb) | 1068,80 | 0/10 | [видео](results/box_target_strong/evaluation/model_1000/inference.mp4) · [метрики](results/box_target_strong/evaluation/model_1000/metrics.json) |
+| qpos_strong | [train_qpos_strong.ipynb](notebooks/train_qpos_strong.ipynb) | 4538,28 | 0/10 | [видео](results/qpos_strong/evaluation/model_1000/inference.mp4) · [метрики](results/qpos_strong/evaluation/model_1000/metrics.json) |
+| entropy_low | [train_entropy_low.ipynb](notebooks/train_entropy_low.ipynb) | 1292,16 | 9/10 | [видео](results/entropy_low/evaluation/model_1000/inference.mp4) · [метрики](results/entropy_low/evaluation/model_1000/metrics.json) |
 
 SR измеряется на десяти эпизодах с одинаковыми seed 42–51. Финальный `mean_reward` извлечён из TensorBoard. Для baseline в первоначальном JSON записано значение итерации 998, а в таблице приведено окончательное значение итерации 1000.
 
